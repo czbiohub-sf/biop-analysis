@@ -1,0 +1,10 @@
+run("Enhance Contrast...", "saturated=0.35");
+run("Duplicate...", " ");
+run("Gaussian Blur...", "sigma=5");
+setOption("BlackBackground", true);
+run("Convert to Mask");
+run("Options...", "iterations=5 count=1 black do=Dilate");
+run("Close-");
+run("Options...", "iterations=5 count=1 black do=Erode");
+run("Set Measurements...", "area perimeter shape redirect=None decimal=3");
+run("Analyze Particles...", "size=300-30000 circularity=0.3-1.0 display clear add");

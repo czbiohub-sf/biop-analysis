@@ -9,10 +9,13 @@ Results are plotted in Jupyter notebooks (`spheroid-plots.ipynb` and `cylinder-p
 ## Repository
 
 ### License
-This software is licensed under the BSD 3-Clause License.
+This software is licensed under the MIT License.
 
 ### Reporting security issues
-If you believe you have found a security issue, please responsibly disclose by contacting us at security@chanzuckerberg.com.
+If you believe you have found a security issue, please responsibly disclose by contacting us at security@biohub.org.
 
 ### Code of conduct
-This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to opensource@chanzuckerberg.com.
+This project adheres to the Contributor Covenant code of conduct. By participating, you are expected to uphold this code. Please report unacceptable behavior to opensource@biohub.org.
+
+## Acknowledgements
+This analysis suite was developed by Michelle W.L. Khoo (@mwlkhoo), as a member of Rafael-Gomez Sjoberg's (@rafa-gomez-s) Bioengineering team at Biohub.

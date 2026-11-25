@@ -2,13 +2,13 @@
 
 Includes all scripts for spheroid and cylinder print analysis for the upcoming Biohub Organoid Printer (BiOP) preprint, which is run using the control software in https://github.com/czbiohub-sf/biop. Raw .czi images are not included in this repo due to file size limitations, but are available upon request.
 
-## Methods
+### Overview
 
 Spheroids are segmented and analyzed using intensity thresholding in an ImageJ macro (`imagej/macros/`) which outputs spheroid size and circularity metrics in a .csv (`imagej/exports/`). All ImageJ macros should be run in ImageJ/Fiji. Cylinders are segmented and analyzed using OpenCV intensity thresholding in a Jupyter notebook (`biop-analysis/cylinder-segmentation.ipynb`).
 
 Results are plotted in Jupyter notebooks (`biop-analysis/spheroid-plots.ipynb` and `biop-analysis/cylinder-plots.ipynb`).
 
-## Usage
+### Usage
 
 Before running any notebook, install dependencies: `pip install -r requirements.txt`
 

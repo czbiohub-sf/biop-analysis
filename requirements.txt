@@ -1,0 +1,7 @@
+czifile==2026.11.12
+matplotlib==3.11.2
+numpy==2.5.5
+opencv_python==5.1.0.95
+pandas==3.1.1
+scipy==1.18.1
+seaborn==0.13.2

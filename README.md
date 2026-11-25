@@ -1,6 +1,6 @@
 # BiOP Analysis
 
-Includes all scripts for spheroid and cylinder print analysis for the upcoming Biohub Organoid Printer (BiOP) prepint, which is run using the control software in https://github.com/czbiohub-sf/biop. Raw .czi images are not included in this repo due to file size limitations, but are available upon request.
+Includes all scripts for spheroid and cylinder print analysis for the upcoming Biohub Organoid Printer (BiOP) preprint, which is run using the control software in https://github.com/czbiohub-sf/biop. Raw .czi images are not included in this repo due to file size limitations, but are available upon request.
 
 ## Methods
 

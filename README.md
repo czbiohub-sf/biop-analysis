@@ -14,7 +14,7 @@ Before running any notebook, install dependencies: `pip install -r requirements.
 
 To segment cylinders using `biop-analysis/cylinder-segmentation.ipynb`:
 1. Request .czi images
-2. Edit `biop-analysis/cylinder-image-dir.json` with the absolute path to the data folder with all .czi files
+2. Edit `biop-analysis/cylinder-image-dir.json` to point to the .czi data folder
 3. Run the notebook
 
 ## Repository

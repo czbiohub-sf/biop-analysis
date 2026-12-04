@@ -20,7 +20,7 @@ To segment cylinders using `biop-analysis/cylinder-segmentation.ipynb`:
 ## Repository
 
 ### License
-This software is licensed under the MIT License. All data provided is licensed under Creative Commons Attribution 4.0.
+This software is licensed under the MIT License. All data in this repo (CSV files, images and plots) is © 2026 CZ Biohub SF, LLC and licensed under CC BY 4.0
 
 ### Reporting security issues
 If you believe you have found a security issue, please responsibly disclose by contacting us at security@biohub.org.
